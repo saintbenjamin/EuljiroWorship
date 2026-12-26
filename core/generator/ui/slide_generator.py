@@ -941,7 +941,7 @@ class SlideGenerator(QMainWindow):
         if style == "hymn":
             return "hymn"
 
-        if style == "respo":
+        if style in {"respo", "respo_single"}:
             return "respo"
 
         if style == "verse":

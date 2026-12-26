@@ -67,7 +67,7 @@ function renderVerse(data) {
         <div class="verse-captbox">
             <div class="verse-caption">${data.caption || ""}</div>
         </div>
-        <div class="verse-headline">${String(data.headline || "").replace(/\n/g, "<br>")}</div>
+        <div class="verse-headline">${String(data.headline || "").split("\n").map(line => `<div>${line}</div>`).join("")}</div>
     `;
 
     const verseEl = container.querySelector(".verse-headline");

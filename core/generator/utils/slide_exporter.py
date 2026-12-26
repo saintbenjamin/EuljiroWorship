@@ -18,6 +18,7 @@ display. The exporter applies style-specific rules such as line
 segmentation, verse splitting, and style normalization.
 """
 
+from core.generator.utils.responsive_reading import responsive_blocks
 from core.config import constants
 from core.generator.utils.text_splitter import split_by_length
 from core.generator.utils.segment_utils import segment_lyrics_for_export
@@ -43,7 +44,8 @@ class SlideExporter:
 
     - ``respo``
 
-        - Each response line is exported as an individual ``verse``-style slide.
+        - Adjacent leader/congregation lines share a ``verse``-style slide.
+        - ``respo_single`` preserves one response line per slide.
 
     - ``intro`` / ``blank``
 
@@ -159,15 +161,14 @@ class SlideExporter:
                     })
                 continue
 
-            # Responsive reading (each line = 1 slide)
-            elif style == "respo":
-                for line in headline.splitlines():
-                    if line.strip():
-                        output.append({
-                            "style": "verse",
-                            "caption": caption,
-                            "headline": line.strip()
-                        })
+            # Pair only adjacent leader/congregation rows; shared readings stay alone.
+            elif style in {"respo", "respo_single"}:
+                for block in responsive_blocks(headline, paired=style == "respo"):
+                    output.append({
+                        "style": "verse",
+                        "caption": caption,
+                        "headline": block,
+                    })
                 continue
 
             # Intro or blank

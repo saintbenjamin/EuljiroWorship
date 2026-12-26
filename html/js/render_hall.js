@@ -102,12 +102,14 @@ function renderVerse(data) {
         <div class="verse-captbox">
             <div class="verse-caption">${data.caption || ""}</div>
         </div>
-        <div class="verse-headline">${String(data.headline || '').replace(/\n/g, "<br>")}</div></div>
+        <div class="verse-headline">${String(data.headline || '').split("\n").map(line => `<div>${line}</div>`).join("")}</div></div>
     `;
 
     // Automatically reduce font size if verse text overflows
     const verseEl = container.querySelector(".verse-headline");
-    autoShrinkFont(verseEl, 100, 5);
+    verseEl.style.boxSizing = "border-box";
+    for (const row of verseEl.children) row.style.flexShrink = "0";
+    autoShrinkFont(verseEl, 100, 16, "important");
 }
 
 /**

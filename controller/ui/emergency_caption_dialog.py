@@ -842,8 +842,8 @@ class EmergencyCaptionDialog(QDialog):
         caption_input = self.input3.text().strip()
         headline = self.input2.toPlainText().strip()
 
-        if style_code == "respo" and caption_input.isdigit():
-            self.finalized_slides = factory.create_from_respo(int(caption_input))
+        if style_code in {"respo", "respo_single"} and caption_input.isdigit():
+            self.finalized_slides = factory.create_from_respo(int(caption_input), style=style_code)
 
         elif style_code == "hymn" and caption_input.isdigit():
             self.finalized_slides = factory.create_from_hymn(int(caption_input))

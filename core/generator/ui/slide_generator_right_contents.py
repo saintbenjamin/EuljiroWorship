@@ -109,8 +109,8 @@ class SlideGeneratorRightContents(QWidget):
             self.subpane = LyricsContent(self, self.generator_window, caption, headline)
         elif self.style == "prayer":
             self.subpane = PrayerContent(self, self.generator_window, caption, headline)
-        elif self.style == "respo":
-            self.subpane = RespoContent(self, self.generator_window, caption, headline)
+        elif self.style in {"respo", "respo_single"}:
+            self.subpane = RespoContent(self, self.generator_window, caption, headline, style=self.style)
         elif self.style == "verse":
             self.subpane = VerseContent(self, self.generator_window, caption, headline)
         elif self.style == "video":

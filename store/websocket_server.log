@@ -779,3 +779,96 @@ OSError: [Errno 10048] error while attempting to bind on address ('::', 8765, 0,
 [2026-11-08 07:15:20,374] [INFO] [*] WebSocket server starting on ws://0.0.0.0:8765/ws
 [2026-11-08 08:39:46,517] [INFO] [*] WebSocket server starting on ws://0.0.0.0:8765/ws
 [2026-11-08 08:44:08,079] [INFO] [*] WebSocket server starting on ws://0.0.0.0:8765/ws
+[2026-11-08 12:05:45,848] [INFO] [*] WebSocket server starting on ws://0.0.0.0:8765/ws
+[2026-11-13 18:59:52,570] [INFO] [*] WebSocket server starting on ws://0.0.0.0:8765/ws
+[2026-11-13 19:02:18,601] [INFO] [*] WebSocket server starting on ws://0.0.0.0:8765/ws
+[2026-11-13 19:04:57,618] [INFO] [*] WebSocket server starting on ws://0.0.0.0:8765/ws
+[2026-11-13 20:17:01,398] [INFO] [*] WebSocket server starting on ws://0.0.0.0:8765/ws
+[2026-11-15 06:23:40,985] [INFO] [*] WebSocket server starting on ws://0.0.0.0:8765/ws
+[2026-11-15 08:07:47,369] [INFO] [*] WebSocket server starting on ws://0.0.0.0:8765/ws
+[2026-11-15 08:08:36,879] [INFO] [*] WebSocket server starting on ws://0.0.0.0:8765/ws
+[2026-11-20 19:23:33,600] [INFO] [*] WebSocket server starting on ws://0.0.0.0:8765/ws
+[2026-11-20 19:27:53,846] [INFO] [*] WebSocket server starting on ws://0.0.0.0:8765/ws
+[2026-11-22 08:16:57,942] [INFO] [*] WebSocket server starting on ws://0.0.0.0:8765/ws
+[2026-11-22 11:19:50,445] [INFO] [*] WebSocket server starting on ws://0.0.0.0:8765/ws
+[2026-11-29 08:18:02,396] [INFO] [*] WebSocket server starting on ws://0.0.0.0:8765/ws
+[2026-11-29 08:18:02,405] [INFO] [⇓] Server shutting down: closing 0 clients
+[2026-11-29 08:18:02,406] [ERROR] [!] WebSocket server crashed unexpectedly.
+Traceback (most recent call last):
+  File "server\websocket_server.py", line 223, in main
+    web.run_app(app, port=port)
+  File "aiohttp\web.py", line 530, in run_app
+  File "asyncio\base_events.py", line 654, in run_until_complete
+PermissionError: [Errno 13] error while attempting to bind on address ('::', 8765, 0, 0): 액세스 권한에 의해 숨겨진 소켓에 액세스를 시도했습니다
+[2026-11-29 08:19:27,401] [INFO] [*] WebSocket server starting on ws://0.0.0.0:8765/ws
+[2026-11-29 08:19:27,404] [INFO] [⇓] Server shutting down: closing 0 clients
+[2026-11-29 08:19:27,404] [ERROR] [!] WebSocket server crashed unexpectedly.
+Traceback (most recent call last):
+  File "server\websocket_server.py", line 223, in main
+    web.run_app(app, port=port)
+  File "aiohttp\web.py", line 530, in run_app
+  File "asyncio\base_events.py", line 654, in run_until_complete
+PermissionError: [Errno 13] error while attempting to bind on address ('::', 8765, 0, 0): 액세스 권한에 의해 숨겨진 소켓에 액세스를 시도했습니다
+[2026-11-29 08:19:33,669] [INFO] [*] WebSocket server starting on ws://0.0.0.0:8765/ws
+[2026-11-29 08:19:33,671] [INFO] [⇓] Server shutting down: closing 0 clients
+[2026-11-29 08:19:33,672] [ERROR] [!] WebSocket server crashed unexpectedly.
+Traceback (most recent call last):
+  File "server\websocket_server.py", line 223, in main
+    web.run_app(app, port=port)
+  File "aiohttp\web.py", line 530, in run_app
+  File "asyncio\base_events.py", line 654, in run_until_complete
+PermissionError: [Errno 13] error while attempting to bind on address ('::', 8765, 0, 0): 액세스 권한에 의해 숨겨진 소켓에 액세스를 시도했습니다
+[2026-11-29 08:20:17,670] [INFO] [*] WebSocket server starting on ws://0.0.0.0:8765/ws
+[2026-11-29 08:20:17,674] [INFO] [⇓] Server shutting down: closing 0 clients
+[2026-11-29 08:20:17,674] [ERROR] [!] WebSocket server crashed unexpectedly.
+Traceback (most recent call last):
+  File "server\websocket_server.py", line 223, in main
+    web.run_app(app, port=port)
+  File "aiohttp\web.py", line 530, in run_app
+  File "asyncio\base_events.py", line 654, in run_until_complete
+PermissionError: [Errno 13] error while attempting to bind on address ('::', 8765, 0, 0): 액세스 권한에 의해 숨겨진 소켓에 액세스를 시도했습니다
+[2026-11-29 08:20:25,090] [INFO] [*] WebSocket server starting on ws://0.0.0.0:8765/ws
+[2026-11-29 08:20:25,094] [INFO] [⇓] Server shutting down: closing 0 clients
+[2026-11-29 08:20:25,095] [ERROR] [!] WebSocket server crashed unexpectedly.
+Traceback (most recent call last):
+  File "server\websocket_server.py", line 223, in main
+    web.run_app(app, port=port)
+  File "aiohttp\web.py", line 530, in run_app
+  File "asyncio\base_events.py", line 654, in run_until_complete
+PermissionError: [Errno 13] error while attempting to bind on address ('0.0.0.0', 8765): 액세스 권한에 의해 숨겨진 소켓에 액세스를 시도했습니다
+[2026-11-29 08:22:20,147] [INFO] [*] WebSocket server starting on ws://0.0.0.0:8765/ws
+[2026-11-29 08:23:57,915] [INFO] [*] WebSocket server starting on ws://0.0.0.0:8765/ws
+[2026-12-02 11:32:21,922] [INFO] [*] WebSocket server starting on ws://0.0.0.0:8765/ws
+[2026-12-02 11:35:32,880] [INFO] [*] WebSocket server starting on ws://0.0.0.0:8765/ws
+[2026-12-02 11:36:59,357] [INFO] [*] WebSocket server starting on ws://0.0.0.0:8765/ws
+[2026-12-06 08:11:06,840] [INFO] [*] WebSocket server starting on ws://0.0.0.0:8765/ws
+[2026-12-06 12:39:16,805] [INFO] [*] WebSocket server starting on ws://0.0.0.0:8765/ws
+[2026-12-06 12:39:50,997] [INFO] [*] WebSocket server starting on ws://0.0.0.0:8765/ws
+[2026-12-06 13:00:29,244] [INFO] [*] WebSocket server starting on ws://0.0.0.0:8765/ws
+[2026-12-06 13:00:39,127] [INFO] [*] WebSocket server starting on ws://0.0.0.0:8765/ws
+[2026-12-06 13:38:55,535] [INFO] [*] WebSocket server starting on ws://0.0.0.0:8765/ws
+[2026-12-06 15:31:39,783] [INFO] [*] WebSocket server starting on ws://0.0.0.0:8765/ws
+[2026-12-09 11:25:05,981] [INFO] [*] WebSocket server starting on ws://0.0.0.0:8765/ws
+[2026-12-13 06:16:14,086] [INFO] [*] WebSocket server starting on ws://0.0.0.0:8765/ws
+[2026-12-13 12:07:17,737] [INFO] [*] WebSocket server starting on ws://0.0.0.0:8765/ws
+[2026-12-13 12:08:00,823] [INFO] [*] WebSocket server starting on ws://0.0.0.0:8765/ws
+[2026-12-13 12:08:10,827] [INFO] [*] WebSocket server starting on ws://0.0.0.0:8765/ws
+[2026-12-13 12:24:59,373] [INFO] [*] WebSocket server starting on ws://0.0.0.0:8765/ws
+[2026-12-16 11:21:17,305] [INFO] [*] WebSocket server starting on ws://0.0.0.0:8765/ws
+[2026-12-19 15:58:21,883] [INFO] [*] WebSocket server starting on ws://0.0.0.0:8765/ws
+[2026-12-19 18:09:52,952] [INFO] [*] WebSocket server starting on ws://0.0.0.0:8765/ws
+[2026-12-20 08:22:38,819] [INFO] [*] WebSocket server starting on ws://0.0.0.0:8765/ws
+[2026-12-24 10:07:07,799] [INFO] [*] WebSocket server starting on ws://0.0.0.0:8765/ws
+[2026-12-24 10:14:05,327] [INFO] [*] WebSocket server starting on ws://0.0.0.0:8765/ws
+[2026-12-24 18:27:22,410] [INFO] [*] WebSocket server starting on ws://0.0.0.0:8765/ws
+[2026-12-24 21:26:23,331] [INFO] [*] WebSocket server starting on ws://0.0.0.0:8765/ws
+[2026-12-24 21:29:30,865] [INFO] [*] WebSocket server starting on ws://0.0.0.0:8765/ws
+[2026-12-24 21:40:26,566] [INFO] [*] WebSocket server starting on ws://0.0.0.0:8765/ws
+[2026-12-25 08:02:48,675] [INFO] [*] WebSocket server starting on ws://0.0.0.0:8765/ws
+[2026-12-25 08:23:59,504] [INFO] [*] WebSocket server starting on ws://0.0.0.0:8765/ws
+[2026-12-25 08:44:24,692] [INFO] [*] WebSocket server starting on ws://0.0.0.0:8765/ws
+[2026-12-25 08:46:54,471] [INFO] [*] WebSocket server starting on ws://0.0.0.0:8765/ws
+[2026-12-25 08:47:35,700] [INFO] [*] WebSocket server starting on ws://0.0.0.0:8765/ws
+[2026-12-25 10:04:27,956] [INFO] [*] WebSocket server starting on ws://0.0.0.0:8765/ws
+[2026-12-26 12:48:45,279] [INFO] [*] WebSocket server starting on ws://0.0.0.0:8765/ws
+[2026-12-26 12:51:41,739] [INFO] [*] WebSocket server starting on ws://0.0.0.0:8765/ws

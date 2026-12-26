@@ -36,6 +36,7 @@ STYLE_ALIASES = {
     "hymn":   "새찬송가",     # Hymnal number
     "lyrics": "찬양가사",     # General praise lyrics
     "respo":  "성시교독",     # Responsive reading
+    "respo_single": "성시단독", # One speaker per slide
     "prayer": "대표기도",     # Representative prayer
     "verse":  "성경봉독",     # Scripture reading
     "anthem": "찬양제목",     # Anthem title

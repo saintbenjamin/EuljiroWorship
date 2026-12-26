@@ -90,7 +90,7 @@ class RespoContent(QWidget):
             updated slide data via :meth:`build_respo_slide`.
     """
 
-    def __init__(self, parent, generator_window, caption: str = "", headline: str = ""):
+    def __init__(self, parent, generator_window, caption: str = "", headline: str = "", style: str = "respo"):
         """
         Initialize the responsive reading editor.
 
@@ -110,6 +110,7 @@ class RespoContent(QWidget):
             None
         """
         super().__init__(parent)
+        self.style = style
         self.caption = caption
         self.headline = headline
         self.respo_data = {}
@@ -272,7 +273,7 @@ class RespoContent(QWidget):
                 - headline: formatted HTML body
         """
         return {
-            "style": "respo",
+            "style": self.style,
             "caption": self.capt_edit.text().strip(),
             "headline": self.format_responsive_text()
         }

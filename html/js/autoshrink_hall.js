@@ -14,13 +14,13 @@
  * @param {number} minFont
  *        Lower bound for font size in pixels
  */
-function autoShrinkFont(el, maxFont = 80, minFont = 16) {
+function autoShrinkFont(el, maxFont = 80, minFont = 16, priority = "") {
     // Allow content to expand naturally while measuring overflow
     el.style.overflow = "visible";
 
     // Start from the maximum font size
     let font = maxFont;
-    el.style.fontSize = font + "px";
+    el.style.setProperty("font-size", font + "px", priority);
 
     // Gradually decrease font size until content fits
     while (
@@ -28,6 +28,6 @@ function autoShrinkFont(el, maxFont = 80, minFont = 16) {
         (el.scrollWidth > el.offsetWidth || el.scrollHeight > el.offsetHeight)
     ) {
         font--;
-        el.style.fontSize = font + "px";
+        el.style.setProperty("font-size", font + "px", priority);
     }
 }

@@ -204,7 +204,7 @@ class EmergencySlideFactory:
 
         return result
 
-    def create_from_respo(self, number: int) -> list[dict]:
+    def create_from_respo(self, number: int, style: str = "respo") -> list[dict]:
         """
         Load a responsive reading (교독문) JSON by number and generate slides.
 
@@ -235,18 +235,12 @@ class EmergencySlideFactory:
                 title = data.get("title", f"성시교독 {number}번")
                 slides_raw = data.get("slides", [])
 
-                slides = []
-                for entry in slides_raw:
-                    speaker = entry.get("speaker", "").strip()
-                    headline = entry.get("headline", "").strip()
-                    if speaker or headline:
-                        slides.append({
-                            "style": "verse",
-                            "caption": title,
-                            "headline": f"<b>{speaker}:</b> {headline}"
-                        })
-
-                return slides
+                from core.generator.utils.slide_exporter import SlideExporter
+                return SlideExporter().export([{
+                    "style": style,
+                    "caption": title,
+                    "headline": self.format_responsive_text(slides_raw),
+                }])
 
         except Exception:
             return [{
@@ -351,6 +345,11 @@ class EmergencySlideFactory:
             list[dict]:
                 List of slide dictionaries ready to be exported.
         """
+        if style in {"respo", "respo_single"}:
+            from core.generator.utils.slide_exporter import SlideExporter
+            return SlideExporter().export([{
+                "style": style, "caption": caption, "headline": text,
+            }])
         if style == "lyrics":
             lines = text.strip().split("\n")
             slides = []
